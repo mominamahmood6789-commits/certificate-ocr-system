@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Certificate OCR System</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Certificate OCR System</h1>
+
+        <p>Upload your certificate (PDF, JPG or PNG)</p>
+
+        <form action="/upload" method="post" enctype="multipart/form-data">
+
+            <input type="file" name="file" required>
+
+            <br><br>
+
+            <button type="submit">Extract Information</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
